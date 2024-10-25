@@ -5,7 +5,7 @@ let iconoMenu = document.getElementById('icono');
 
 let estadoM = false;
 
-// Templates
+// Plantilla
 const templateMenu = `
 <div class="padre">
     <div>
@@ -20,7 +20,7 @@ const templateMenu = `
 </div>
 `;
 
-//Clases
+// Clases 
 class AbMenu{
     openMenu(tipo){
         if(tipo === 'open'){

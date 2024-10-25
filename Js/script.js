@@ -60,7 +60,7 @@ botonColor.addEventListener('click', () => {
 // validar formulario
 const nombre = document.querySelector('.nombre').value
 const correo = document.querySelector('.email').value
-const mensaj = document.querySelector('.mensaj').value
+const mensaj = document.querySelector('.mensaje').value
 const botonValidar = document.querySelector('#btnValidar')
 const alerta = document.getElementById('alerta')
 
