@@ -101,6 +101,15 @@ footer,
   color: var(--crema) !important;
 }
 
+/* Texto dentro de botones (incluye los spans ES/EN) */
+.boton-1 *,
+.boton-2 *,
+#btnValidar,
+#botContactame *,
+.idioma-btn {
+  color: var(--crema) !important;
+}
+
 /* ---- Formulario ---- */
 .seccion-form input,
 .seccion-form textarea {
