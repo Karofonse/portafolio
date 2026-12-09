@@ -121,9 +121,11 @@ footer,
   color: var(--crema) !important;
 }
 
+.divMenu nav .divIcoMenu .icoMenu,
 .divMenu nav .divIcoMenu .icoMenu ion-icon,
 #icono {
-  color: var(--granate) !important;
+  color: var(--crema) !important;
+  background-color: var(--granate) !important;
 }
 
 /* ---- Modal de contacto ---- */
