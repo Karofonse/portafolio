@@ -33,30 +33,6 @@ function cerrarMen() {
     abrirMen.style.top = '-1000px'
 }
 
-//cambiar color de la pagina
-const botonColor = document.querySelector('.camb-color');
-const body = document.querySelector('body');
-const icoCam = document.getElementById('icoCol')
-var estado = 'negro';
-
-botonColor.addEventListener('click', () => { 
-    switch(estado) {
-        case 'blanco':
-            body.className = 'dark';
-            icoCam.name = 'sunny';
-            icoCam.style.transition = 'all .8s';
-            estado = 'negro';
-            break;
-        case 'negro':
-            estado = 'blanco';
-            icoCam.name = 'moon';
-            icoCam.style.transition = 'all .8s';
-            body.style.transition = 'all .8s';
-            body.className = 'ligth';
-            break;
-    }
-});
-
 // validar formulario
 const nombre = document.querySelector('.nombre').value
 const correo = document.querySelector('.email').value
