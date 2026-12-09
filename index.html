@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta http-equiv="X-UA-Compatible" content="ie=edge">
-	<meta name="description" content="Andrea Fonseca: UX/UI and graphic & web designer. Social and ad creatives, landing pages and websites (Figma, WordPress, Webflow, Framer).">
+	<meta name="description" content="Andrea Fonseca · Diseñadora UX/UI y web. Piezas para redes, landings y sitios web. / UX/UI & web designer: social creatives, landing pages and websites.">
 
 	<title>Andrea Fonseca | UX/UI & Web Designer</title>
 
@@ -22,12 +22,65 @@
 		integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous" />
 
 	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
 	<style>
-		.plantillas-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin-top: 12px; }
-		.plantillas-grid img { width: 100%; border-radius: 8px; display: block; }
+		/* ---- Idioma: se muestra solo el texto del idioma activo ---- */
+		html[data-lang="es"] .en { display: none !important; }
+		html[data-lang="en"] .es { display: none !important; }
+
+		.idioma-btn {
+			position: fixed; left: 16px; bottom: 16px; z-index: 900;
+			background: #6b2fd6; color: #fff; border: 0; border-radius: 999px;
+			padding: 8px 16px; font-weight: bold; letter-spacing: .05em; cursor: pointer;
+			box-shadow: 0 4px 14px rgba(0, 0, 0, .3);
+		}
+
+		/* ---- Plantillas: carrusel ---- */
 		.plantillas-bloque { margin-bottom: 56px; }
 		.plantillas-bloque h1 { font-size: 200%; margin: 0 0 6px; }
-		.plantillas-bloque p { margin: 0 0 8px; }
+		.plantillas-bloque p { margin: 0 0 12px; }
+		.carr-wrap { position: relative; }
+		.carrusel {
+			display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
+			padding: 6px 2px 14px; scrollbar-width: thin;
+		}
+		.carrusel img {
+			flex: 0 0 auto; height: 340px; width: auto; max-width: 80vw;
+			border-radius: 10px; cursor: zoom-in; scroll-snap-align: start;
+			box-shadow: 0 6px 18px rgba(0, 0, 0, .35); transition: transform .2s;
+		}
+		.carrusel img:hover { transform: translateY(-3px); }
+		.carr-controles { display: flex; gap: 8px; justify-content: flex-end; margin-top: 4px; }
+		.carr-controles button {
+			background: transparent; color: #b99bff; border: 1px solid #b99bff;
+			border-radius: 999px; width: 38px; height: 38px; font-size: 18px; cursor: pointer;
+		}
+		.carr-controles button:hover { background: #b99bff; color: #0b0b1e; }
+
+		/* ---- Visor emergente ---- */
+		.visor {
+			position: fixed; inset: 0; z-index: 2000; background: rgba(5, 5, 20, .92);
+			display: flex; align-items: center; justify-content: center; padding: 16px;
+		}
+		.visor[hidden] { display: none; }
+		.visor img {
+			max-width: 92vw; max-height: 86vh; border-radius: 10px; box-shadow: 0 10px 40px rgba(0, 0, 0, .6);
+		}
+		.visor button {
+			position: absolute; background: rgba(255, 255, 255, .12); color: #fff; border: 0;
+			border-radius: 999px; width: 46px; height: 46px; font-size: 22px; cursor: pointer;
+		}
+		.visor button:hover { background: rgba(255, 255, 255, .25); }
+		#vCerrar { top: 16px; right: 16px; }
+		#vAnt { left: 16px; top: 50%; transform: translateY(-50%); }
+		#vSig { right: 16px; top: 50%; transform: translateY(-50%); }
+		#vContador {
+			position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%);
+			color: #fff; font-family: system-ui, sans-serif; font-size: 14px; opacity: .85;
+		}
+		@media (max-width: 600px) {
+			.carrusel img { height: 260px; }
+		}
 	</style>
 </head>
 
@@ -62,16 +115,16 @@
 					<div class="divText" data-aos="fade-up">
 						<div>
 							<h3>
-								<hr> Hi, <span>I'm Andrea Fonseca</span>
+								<hr> <span class="es">Hola, soy</span><span class="en">Hi, I'm</span> <span>Andrea Fonseca</span>
 							</h3>
 							<br>
 							<h1>
-								UX/UI & Web Designer.
+								<span class="es">Diseñadora UX/UI y Web.</span><span class="en">UX/UI & Web Designer.</span>
 							</h1>
 						</div>
 						<div>
 							<p>
-								I design social and ad creatives, landing pages and websites that are ready to launch, on desktop and mobile.
+								<span class="es">Diseño piezas para redes, landings y sitios web listos para publicar, en escritorio y celular.</span><span class="en">I design social and ad creatives, landing pages and websites that are ready to launch, on desktop and mobile.</span>
 							</p>
 						</div>
 						<div id="div-redes">
@@ -103,8 +156,8 @@
 					<p id="cerrarCon">X</p>
 				</div>
 				<div>
-					<p>Let's work together!</p>
-					<h2>Contact me!</h2>
+					<p><span class="es">¡Trabajemos juntas!</span><span class="en">Let's work together!</span></p>
+					<h2><span class="es">Contáctame</span><span class="en">Contact me!</span></h2>
 				</div>
 				<div>
 					<a href="https://www.instagram.com/karo.fonse/" target="_blank">
@@ -128,27 +181,30 @@
 		</div>
 	</div>
 
+	<!--boton de idioma-->
+	<button id="btnIdioma" class="idioma-btn" type="button" aria-label="Cambiar idioma / Change language">EN</button>
+
 	<!-- Resumen web -->
 	<section class="seccionMi" id="sobreMi">
 		<div class="contenedor">
 			<div class="divSecMi">
 				<div class="text" data-aos="fade-up" id="habilidades">
 					<div>
-						<h3>About me:</h3>
+						<h3><span class="es">Sobre mí:</span><span class="en">About me:</span></h3>
 						<br>
 						<h1>
-							Designer who builds
+							<span class="es">Diseñadora que construye</span><span class="en">Designer who builds</span>
 						</h1>
 						<br>
 						<p>
-							I'm a UX/UI and graphic & web designer from Colombia, working remotely. I design social and ad creatives in the formats each platform needs, landing pages for desktop and mobile, and websites on WordPress, Webflow, Wix and Framer.
+							<span class="es">Soy diseñadora UX/UI y gráfica y web, de Colombia, y trabajo de forma remota. Diseño piezas para redes y anuncios en el formato de cada plataforma, landings para escritorio y celular, y sitios en WordPress, Webflow, Wix y Framer.</span><span class="en">I'm a UX/UI and graphic & web designer from Colombia, working remotely. I design social and ad creatives in the formats each platform needs, landing pages for desktop and mobile, and websites on WordPress, Webflow, Wix and Framer.</span>
 							<br>
 							<br>
-							Most of my work is in Figma. I adapt each piece by language and market, apply the brand (logo, colors and templates), and work closely with development, product and marketing teams. I'm comfortable in English for day-to-day collaboration with international teams.
+							<span class="es">Trabajo sobre todo en Figma. Adapto cada pieza por idioma y mercado, aplico la marca (logo, colores y plantillas) y trabajo de cerca con equipos de desarrollo, producto y marketing. Me comunico en inglés con equipos internacionales.</span><span class="en">Most of my work is in Figma. I adapt each piece by language and market, apply the brand (logo, colors and templates), and work closely with development, product and marketing teams. I'm comfortable in English for day-to-day collaboration with international teams.</span>
 						</p>
 					</div>
 					<div data-aos="fade-up">
-						<h3>Tools:</h3>
+						<h3><span class="es">Herramientas:</span><span class="en">Tools:</span></h3>
 					</div>
 					<div class="row habi" data-aos="fade-up">
 						<p>Figma</p>
@@ -163,15 +219,15 @@
 						<p>Wix</p>
 						<p>Framer</p>
 						<p>HTML, CSS, JavaScript</p>
-						<p>UX research</p>
-						<p>Responsive design</p>
+						<p><span class="es">Investigación UX</span><span class="en">UX research</span></p>
+						<p><span class="es">Diseño responsive</span><span class="en">Responsive design</span></p>
 					</div>
 				</div>
 				<br>
 				<br>
 				<div class="desc" data-aos="fade-up">
 					<a href="./Js/CV-Andrea.pdf" download class="boton-1">
-						Download Curriculum
+						<span class="es">Descargar CV</span><span class="en">Download CV</span>
 						<ion-icon name="download"></ion-icon>
 					</a>
 				</div>
@@ -186,8 +242,8 @@
 		<div class="contenedor">
 			<div class="tit" data-aos="fade-up">
 				<div>
-					<h1>Portfolio</h1>
-					<p>Live websites and landing pages.</p>
+					<h1><span class="es">Portafolio</span><span class="en">Portfolio</span></h1>
+					<p><span class="es">Sitios web y landings en vivo.</span><span class="en">Live websites and landing pages.</span></p>
 				</div>
 			</div>
 			<div class="div-portafolio">
@@ -198,10 +254,10 @@
 					</div>
 					<div class="text">
 						<h1>SMF360</h1>
-						<p>Website for a commercial growth company: design and build of the site.</p>
-						<p>Design · Web · WordPress / Webflow</p>
+						<p><span class="es">Sitio web de una empresa de crecimiento comercial: diseño y desarrollo del sitio.</span><span class="en">Website for a commercial growth company: design and build of the site.</span></p>
+						<p><span class="es">Diseño · Web · WordPress / Webflow</span><span class="en">Design · Web · WordPress / Webflow</span></p>
 						<a href="https://smf360.com/" target="_blank" class="boton-2">
-							Visit site
+							<span class="es">Visitar sitio</span><span class="en">Visit site</span>
 							<ion-icon name="open-outline"></ion-icon>
 						</a>
 					</div>
@@ -213,10 +269,10 @@
 					</div>
 					<div class="text">
 						<h1>Teilur Talent</h1>
-						<p>Website for a nearshore hiring platform in Latin America.</p>
-						<p>Design · Web · UX/UI</p>
+						<p><span class="es">Sitio web de una plataforma de contratación nearshore en Latinoamérica.</span><span class="en">Website for a nearshore hiring platform in Latin America.</span></p>
+						<p><span class="es">Diseño · Web · UX/UI</span><span class="en">Design · Web · UX/UI</span></p>
 						<a href="https://www.teilurtalent.com/" target="_blank" class="boton-2">
-							Visit site
+							<span class="es">Visitar sitio</span><span class="en">Visit site</span>
 							<ion-icon name="open-outline"></ion-icon>
 						</a>
 					</div>
@@ -228,10 +284,10 @@
 					</div>
 					<div class="text">
 						<h1>Corteza Therapy</h1>
-						<p>Website for a spa and wellness business in Panama.</p>
-						<p>Design · Web · Landing pages</p>
+						<p><span class="es">Sitio web de un spa y centro de bienestar en Panamá.</span><span class="en">Website for a spa and wellness business in Panama.</span></p>
+						<p><span class="es">Diseño · Web · Landing pages</span><span class="en">Design · Web · Landing pages</span></p>
 						<a href="https://cortezatherapy.com/" target="_blank" class="boton-2">
-							Visit site
+							<span class="es">Visitar sitio</span><span class="en">Visit site</span>
 							<ion-icon name="open-outline"></ion-icon>
 						</a>
 					</div>
@@ -243,10 +299,10 @@
 					</div>
 					<div class="text">
 						<h1>Spa Bismillah Cusco</h1>
-						<p>Website for a spa in Cusco, Peru.</p>
-						<p>Design · Web</p>
+						<p><span class="es">Sitio web de un spa en Cusco, Perú.</span><span class="en">Website for a spa in Cusco, Peru.</span></p>
+						<p><span class="es">Diseño · Web</span><span class="en">Design · Web</span></p>
 						<a href="https://spabismillahcusco.com/" target="_blank" class="boton-2">
-							Visit site
+							<span class="es">Visitar sitio</span><span class="en">Visit site</span>
 							<ion-icon name="open-outline"></ion-icon>
 						</a>
 					</div>
@@ -258,10 +314,10 @@
 					</div>
 					<div class="text">
 						<h1>Rizalma</h1>
-						<p>Website project.</p>
-						<p>Design · Web</p>
+						<p><span class="es">Proyecto de sitio web.</span><span class="en">Website project.</span></p>
+						<p><span class="es">Diseño · Web</span><span class="en">Design · Web</span></p>
 						<a href="https://rizalma.com/" target="_blank" class="boton-2">
-							Visit site
+							<span class="es">Visitar sitio</span><span class="en">Visit site</span>
 							<ion-icon name="open-outline"></ion-icon>
 						</a>
 					</div>
@@ -277,60 +333,89 @@
 		<div class="contenedor">
 			<div class="tit" data-aos="fade-up">
 				<div>
-					<h1>Social media templates</h1>
-					<p>Templates I designed for my clients, shown as delivered.</p>
+					<h1><span class="es">Plantillas para redes</span><span class="en">Social media templates</span></h1>
+					<p><span class="es">Plantillas que diseñé para mis clientes, tal como fueron entregadas.</span><span class="en">Templates I designed for my clients, shown as delivered.</span></p>
 				</div>
 			</div>
 
 			<div class="plantillas-bloque" data-aos="fade-up">
 				<h1>Colvía Transportes</h1>
-				<p>Social media posts, 1080×1080.</p>
-				<div class="plantillas-grid">
-					<img src="./images/plantillas/colvia-1.jpg" alt="Colvía Transportes social media template, page 1">
-					<img src="./images/plantillas/colvia-2.jpg" alt="Colvía Transportes social media template, page 2">
-					<img src="./images/plantillas/colvia-3.jpg" alt="Colvía Transportes social media template, page 3">
-					<img src="./images/plantillas/colvia-4.jpg" alt="Colvía Transportes social media template, page 4">
-					<img src="./images/plantillas/colvia-5.jpg" alt="Colvía Transportes social media template, page 5">
+				<p><span class="es">Publicaciones para redes, 1080×1080.</span><span class="en">Social media posts, 1080×1080.</span></p>
+				<div class="carr-wrap">
+					<div class="carrusel" data-carrusel>
+						<img src="./images/plantillas/colvia-1.jpg" alt="Colvía Transportes social media template, page 1">
+						<img src="./images/plantillas/colvia-2.jpg" alt="Colvía Transportes social media template, page 2">
+						<img src="./images/plantillas/colvia-3.jpg" alt="Colvía Transportes social media template, page 3">
+						<img src="./images/plantillas/colvia-4.jpg" alt="Colvía Transportes social media template, page 4">
+						<img src="./images/plantillas/colvia-5.jpg" alt="Colvía Transportes social media template, page 5">
+					</div>
+					<div class="carr-controles">
+						<button type="button" data-dir="-1" aria-label="Anterior / Previous">&#8249;</button>
+						<button type="button" data-dir="1" aria-label="Siguiente / Next">&#8250;</button>
+					</div>
 				</div>
 			</div>
 
 			<div class="plantillas-bloque" data-aos="fade-up">
 				<h1>Next Level Business</h1>
-				<p>Social media posts, 1080×1080.</p>
-				<div class="plantillas-grid">
-					<img src="./images/plantillas/nextlevel-1.jpg" alt="Next Level Business social media template, page 1">
-					<img src="./images/plantillas/nextlevel-2.jpg" alt="Next Level Business social media template, page 2">
-					<img src="./images/plantillas/nextlevel-3.jpg" alt="Next Level Business social media template, page 3">
-					<img src="./images/plantillas/nextlevel-4.jpg" alt="Next Level Business social media template, page 4">
-					<img src="./images/plantillas/nextlevel-5.jpg" alt="Next Level Business social media template, page 5">
+				<p><span class="es">Publicaciones para redes, 1080×1080.</span><span class="en">Social media posts, 1080×1080.</span></p>
+				<div class="carr-wrap">
+					<div class="carrusel" data-carrusel>
+						<img src="./images/plantillas/nextlevel-1.jpg" alt="Next Level Business social media template, page 1">
+						<img src="./images/plantillas/nextlevel-2.jpg" alt="Next Level Business social media template, page 2">
+						<img src="./images/plantillas/nextlevel-3.jpg" alt="Next Level Business social media template, page 3">
+						<img src="./images/plantillas/nextlevel-4.jpg" alt="Next Level Business social media template, page 4">
+						<img src="./images/plantillas/nextlevel-5.jpg" alt="Next Level Business social media template, page 5">
+					</div>
+					<div class="carr-controles">
+						<button type="button" data-dir="-1" aria-label="Anterior / Previous">&#8249;</button>
+						<button type="button" data-dir="1" aria-label="Siguiente / Next">&#8250;</button>
+					</div>
 				</div>
 			</div>
 
 			<div class="plantillas-bloque" data-aos="fade-up">
-				<h1>Hominum · 16 de octubre</h1>
-				<p>Publicación para redes sociales.</p>
-				<div class="plantillas-grid">
-					<img src="./images/plantillas/hominum-1.jpg" alt="Hominum social media post, page 1">
-					<img src="./images/plantillas/hominum-2.jpg" alt="Hominum social media post, page 2">
-					<img src="./images/plantillas/hominum-3.jpg" alt="Hominum social media post, page 3">
-					<img src="./images/plantillas/hominum-4.jpg" alt="Hominum social media post, page 4">
-					<img src="./images/plantillas/hominum-5.jpg" alt="Hominum social media post, page 5">
-					<img src="./images/plantillas/hominum-6.jpg" alt="Hominum social media post, page 6">
-					<img src="./images/plantillas/hominum-7.jpg" alt="Hominum social media post, page 7">
-					<img src="./images/plantillas/hominum-8.jpg" alt="Hominum social media post, page 8">
+				<h1>Hominum</h1>
+				<p><span class="es">Publicación para redes sociales.</span><span class="en">Social media post.</span></p>
+				<div class="carr-wrap">
+					<div class="carrusel" data-carrusel>
+						<img src="./images/plantillas/hominum-1.jpg" alt="Hominum social media post, page 1">
+						<img src="./images/plantillas/hominum-2.jpg" alt="Hominum social media post, page 2">
+						<img src="./images/plantillas/hominum-3.jpg" alt="Hominum social media post, page 3">
+						<img src="./images/plantillas/hominum-4.jpg" alt="Hominum social media post, page 4">
+						<img src="./images/plantillas/hominum-5.jpg" alt="Hominum social media post, page 5">
+						<img src="./images/plantillas/hominum-6.jpg" alt="Hominum social media post, page 6">
+						<img src="./images/plantillas/hominum-7.jpg" alt="Hominum social media post, page 7">
+						<img src="./images/plantillas/hominum-8.jpg" alt="Hominum social media post, page 8">
+					</div>
+					<div class="carr-controles">
+						<button type="button" data-dir="-1" aria-label="Anterior / Previous">&#8249;</button>
+						<button type="button" data-dir="1" aria-label="Siguiente / Next">&#8250;</button>
+					</div>
 				</div>
 			</div>
 		</div>
 	</section>
 	<!--fin plantillas-->
 
+	<!--visor emergente de plantillas-->
+	<div class="visor" id="visor" hidden role="dialog" aria-modal="true" aria-label="Vista ampliada / Enlarged view">
+		<button type="button" id="vCerrar" aria-label="Cerrar / Close">&times;</button>
+		<button type="button" id="vAnt" aria-label="Anterior / Previous">&#8249;</button>
+		<img id="vImg" src="" alt="">
+		<button type="button" id="vSig" aria-label="Siguiente / Next">&#8250;</button>
+		<div id="vContador"></div>
+	</div>
+
 	<footer>
 		<section class="seccion-trab" id="contacto">
 			<div class="contenedor">
 				<div class="div-trab">
 					<div>
-						<h3>Contact me</h3>
-						<h1>Let's create something together. Do you need a team member for social creatives, landings or websites?</h1>
+						<h3><span class="es">Contacto</span><span class="en">Contact me</span></h3>
+						<h1>
+							<span class="es">Creemos algo juntas. ¿Necesitas a alguien para creatividades sociales, landings o sitios web?</span><span class="en">Let's create something together. Do you need a team member for social creatives, landings or websites?</span>
+						</h1>
 					</div>
 				</div>
 			</div>
@@ -346,21 +431,22 @@
 						action="https://formspree.io/f/mdojprky"
 						method="POST">
 						<div>
-							<label for="full-name">Name</label>
-							<input type="text" class="nombre" name="name" id="full-name" placeholder="Please enter your name"
-								required="">
+							<label for="full-name"><span class="es">Nombre</span><span class="en">Name</span></label>
+							<input type="text" class="nombre" name="name" id="full-name"
+								placeholder="Escribe tu nombre / Please enter your name" required="">
 						</div>
 						<div>
-							<label for="email-address">Email</label>
+							<label for="email-address"><span class="es">Correo</span><span class="en">Email</span></label>
 							<input type="email" class="email" name="_replyto" id="email-address"
-								placeholder="email@email.com" required="">
+								placeholder="correo@correo.com" required="">
 						</div>
 						<div>
-							<label for="mensaje">Message</label>
-							<textarea type="text" class="mensaje" name="message" placeholder="Please leave your message..." ></textarea>
+							<label for="mensaje"><span class="es">Mensaje</span><span class="en">Message</span></label>
+							<textarea type="text" class="mensaje" name="message"
+								placeholder="Escribe tu mensaje / Please leave your message..."></textarea>
 						</div>
 						<div>
-							<input type="submit" id="btnValidar" class="boton-1" value="Send">
+							<input type="submit" id="btnValidar" class="boton-1" value="Enviar / Send">
 						</div>
 					</form>
 					<div id="alerta">
@@ -373,9 +459,9 @@
 			</div>
 		</section>
 		<div class="otra">
-			<h1>Contact me in other ways</h1>
+			<h1><span class="es">Contáctame de otras formas</span><span class="en">Contact me in other ways</span></h1>
 			<button class="boton-2 text-decoration-none" id="botContactame">
-				Contact
+				<span class="es">Contacto</span><span class="en">Contact</span>
 			</button>
 		</div>
 		<hr>
@@ -406,6 +492,74 @@
 	<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 	<script>
 		AOS.init();
+
+		// ---- Idioma ES / EN ----
+		(function () {
+			const btn = document.getElementById('btnIdioma');
+			function aplicar(lang) {
+				document.documentElement.setAttribute('data-lang', lang);
+				document.documentElement.lang = lang;
+				btn.textContent = lang === 'es' ? 'EN' : 'ES';
+				try { localStorage.setItem('idioma', lang); } catch (e) {}
+			}
+			let guardado = null;
+			try { guardado = localStorage.getItem('idioma'); } catch (e) {}
+			const inicial = guardado || ((navigator.language || 'en').toLowerCase().startsWith('es') ? 'es' : 'en');
+			aplicar(inicial);
+			btn.addEventListener('click', function () {
+				aplicar(document.documentElement.getAttribute('data-lang') === 'es' ? 'en' : 'es');
+			});
+		})();
+
+		// ---- Carruseles de plantillas ----
+		document.querySelectorAll('.carr-controles button').forEach(function (b) {
+			b.addEventListener('click', function () {
+				const carrusel = b.closest('.carr-wrap').querySelector('[data-carrusel]');
+				carrusel.scrollBy({ left: Number(b.dataset.dir) * carrusel.clientWidth * 0.8, behavior: 'smooth' });
+			});
+		});
+
+		// ---- Visor emergente ----
+		(function () {
+			const visor = document.getElementById('visor');
+			const vImg = document.getElementById('vImg');
+			const vContador = document.getElementById('vContador');
+			let grupo = [];
+			let indice = 0;
+
+			function mostrar(i) {
+				indice = (i + grupo.length) % grupo.length;
+				vImg.src = grupo[indice].src;
+				vImg.alt = grupo[indice].alt;
+				vContador.textContent = (indice + 1) + ' / ' + grupo.length;
+			}
+			function abrir(img) {
+				grupo = Array.from(img.closest('[data-carrusel]').querySelectorAll('img'));
+				mostrar(grupo.indexOf(img));
+				visor.hidden = false;
+				document.body.style.overflow = 'hidden';
+				document.getElementById('vCerrar').focus();
+			}
+			function cerrar() {
+				visor.hidden = true;
+				vImg.src = '';
+				document.body.style.overflow = '';
+			}
+
+			document.querySelectorAll('[data-carrusel] img').forEach(function (img) {
+				img.addEventListener('click', function () { abrir(img); });
+			});
+			document.getElementById('vCerrar').addEventListener('click', cerrar);
+			document.getElementById('vAnt').addEventListener('click', function (e) { e.stopPropagation(); mostrar(indice - 1); });
+			document.getElementById('vSig').addEventListener('click', function (e) { e.stopPropagation(); mostrar(indice + 1); });
+			visor.addEventListener('click', function (e) { if (e.target === visor) cerrar(); });
+			document.addEventListener('keydown', function (e) {
+				if (visor.hidden) return;
+				if (e.key === 'Escape') cerrar();
+				if (e.key === 'ArrowLeft') mostrar(indice - 1);
+				if (e.key === 'ArrowRight') mostrar(indice + 1);
+			});
+		})();
 	</script>
 </body>
 
