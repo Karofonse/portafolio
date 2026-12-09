@@ -178,7 +178,7 @@ body.tema { overflow-x: hidden; }
 
 /* CTA final con fondo floral */
 .cta-final {
-  background: url("../images/cta-fondo.webp") center / cover no-repeat;
+  background: url("../images/cta-fondo-v2.jpg") center / cover no-repeat;
   padding: 90px 16px;
   text-align: center;
 }
