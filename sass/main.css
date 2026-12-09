@@ -14,7 +14,7 @@
 #miLogo {
   font-size: 30px;
   font-weight: 900;
-  color: #5e17eb !important;
+  color: #4e111c !important;
 }
 
 @media screen and (max-width: 712px) {
@@ -24,7 +24,7 @@
 }
 
 #miLogo span {
-  color: #00051de8;
+  color: #4e111c;
 }
 
 #miLogo::before {
@@ -37,17 +37,17 @@
 
 .boton-1 {
   padding: 10px 30px;
-  background: #5e17eb;
+  background: #4e111c;
   margin: 10px 0px;
   border-radius: 5px;
   text-decoration: none;
   color: white !important;
   font-weight: 400;
   font-size: 16px !important;
-  border: 2px solid #5e17eb;
+  border: 2px solid #4e111c;
   font-weight: bold;
-  -webkit-box-shadow: 0px 2px 2px #5e17eb;
-          box-shadow: 0px 2px 2px #5e17eb;
+  -webkit-box-shadow: 0px 2px 2px #4e111c;
+          box-shadow: 0px 2px 2px #4e111c;
 }
 
 .boton-1 ion-icon {
@@ -59,24 +59,24 @@
   color: white;
   -webkit-transition: all .3s;
   transition: all .3s;
-  border: 2px solid #00051de8;
+  border: 2px solid #4e111c;
   background-color: transparent;
   text-decoration: none !important;
 }
 
 .boton-2 {
   padding: 10px 30px;
-  background: #00051de8;
+  background: #4e111c;
   margin: 10px 0px;
   border-radius: 5px;
   text-decoration: none;
   color: white !important;
   font-weight: 400;
   font-size: 16px !important;
-  border: 2px solid #00051de8;
+  border: 2px solid #4e111c;
   font-weight: bold;
-  -webkit-box-shadow: 0px 2px 2px #00051de8;
-          box-shadow: 0px 2px 2px #00051de8;
+  -webkit-box-shadow: 0px 2px 2px #4e111c;
+          box-shadow: 0px 2px 2px #4e111c;
 }
 
 .boton-2 ion-icon {
@@ -87,7 +87,7 @@
 .boton-2:hover {
   -webkit-transition: all .3s;
   transition: all .3s;
-  border: 2px solid #5e17eb;
+  border: 2px solid #4e111c;
   background-color: transparent;
   text-decoration: none !important;
   color: white !important;
@@ -108,7 +108,7 @@
 #miLogo {
   font-size: 30px;
   font-weight: 900;
-  color: #5e17eb !important;
+  color: #4e111c !important;
 }
 
 @media screen and (max-width: 712px) {
@@ -118,7 +118,7 @@
 }
 
 #miLogo span {
-  color: #00051de8;
+  color: #4e111c;
 }
 
 #miLogo::before {
@@ -220,13 +220,13 @@
   font-weight: bold;
   padding: 10px;
   border-radius: 50%;
-  background-color: #5e17eb;
+  background-color: #4e111c;
 }
 
 @media screen and (max-width: 950px) {
   .divMenu nav .divIcoMenu .icoMenu ion-icon {
     z-index: 100000;
-    color: #00051de8;
+    color: #4e111c;
   }
 }
 
@@ -236,7 +236,7 @@
   right: 0;
   width: 0%;
   height: 0;
-  background-color: #01000a;
+  background-color: #f6eadf;
   -webkit-box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.329);
           box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.329);
   -webkit-box-orient: vertical;
@@ -257,7 +257,7 @@
 
 .divMenu nav .linkMenu p {
   text-align: center;
-  color: #00051de8;
+  color: #4e111c;
   font-weight: bold;
   font-size: 20px;
 }
@@ -268,7 +268,7 @@
   right: 0;
   width: 450px;
   height: 100vh;
-  background-color: #01000a;
+  background-color: #f6eadf;
   -webkit-box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.329);
           box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.329);
   -webkit-box-orient: vertical;
@@ -369,7 +369,7 @@
 }
 
 .openMenu .padre a:hover {
-  color: #5e17eb;
+  color: #4e111c;
 }
 
 .openMenu .padre a ion-icon {
@@ -389,7 +389,7 @@
   }
 }
 
-#00051dd2#00051de3 * {
+#4e111c#4e111c * {
   margin: 0 !important;
   padding: 0 !important;
   -webkit-box-sizing: border-box;
@@ -415,19 +415,19 @@ body {
 }
 
 .ligth h1 {
-  color: #00051de8;
+  color: #4e111c;
 }
 
 .ligth h3 {
-  color: #00051de8;
+  color: #4e111c;
 }
 
 .ligth p {
-  color: #00051de8;
+  color: #4e111c;
 }
 
 .ligth a {
-  color: #00051de8;
+  color: #4e111c;
 }
 
 .ligth .port-learn {
@@ -439,17 +439,17 @@ body {
 }
 
 .ligth .port-learn .tar-learn h3 {
-  color: #00051de8;
+  color: #4e111c;
 }
 
 .ligth .port-learn .tar-learn p {
-  color: #00051de8;
+  color: #4e111c;
 }
 
 .ligth .port-learn .tar-learn:hover {
   -webkit-transition: all .4s;
   transition: all .4s;
-  background-color: #5e17eb !important;
+  background-color: #4e111c !important;
 }
 
 .ligth .port-learn .tar-learn:hover h3 {
@@ -465,17 +465,17 @@ body {
 }
 
 .ligth .boton-1:hover {
-  color: #5e17eb !important;
+  color: #4e111c !important;
 }
 
 .ligth .boton-2:hover {
-  color: #5e17eb !important;
+  color: #4e111c !important;
 }
 
 .dark {
   -webkit-transition: all .8s;
   transition: all .8s;
-  background-color: #05001b;
+  background-color: #f6eadf;
 }
 
 .dark h1,
@@ -512,11 +512,11 @@ body {
 }
 
 .dark .camb-color ion-icon {
-  color: #00051de8;
+  color: #4e111c;
 }
 
 .dark .tarjeB {
-  background-color: #00051de8 !important;
+  background-color: #4e111c !important;
 }
 
 .div-color-pagina {
@@ -543,7 +543,7 @@ body {
 .div-color-pagina div {
   margin-top: auto;
   cursor: pointer;
-  background-color: #00051de8;
+  background-color: #4e111c;
   border-radius: 50% !important;
   padding: 15px;
   display: -webkit-box;
@@ -692,7 +692,7 @@ header .div-header .divText h3 {
 }
 
 header .div-header .divText h3 span {
-  color: #5e17eb;
+  color: #4e111c;
   font-weight: bold;
 }
 
@@ -709,7 +709,7 @@ header .div-header .divText h1 {
 }
 
 header .div-header .divText h1 span {
-  color: #5e17eb;
+  color: #4e111c;
 }
 
 header .div-header .divText p {
@@ -719,7 +719,7 @@ header .div-header .divText p {
 
 header .div-header .divText p a {
   text-decoration: none;
-  color: #5e17eb;
+  color: #4e111c;
 }
 
 header .div-header .divText p a::after {
@@ -861,7 +861,7 @@ header .div-header .divImg img {
 
 .mensajeBienvenida .tarjeB div h2 {
   font-size: 30px;
-  color: #5e17eb;
+  color: #4e111c;
 }
 
 .mensajeBienvenida .tarjeB div a {
@@ -869,7 +869,7 @@ header .div-header .divImg img {
 }
 
 .mensajeBienvenida .tarjeB div ion-icon {
-  background-color: #5e17eb;
+  background-color: #4e111c;
   font-size: 40px;
   color: white;
   padding: 12px;
@@ -949,7 +949,7 @@ header .div-header .divImg img {
   content: '⇨';
   font-size: 25px;
   padding: 0px 10px;
-  color: #5e17eb;
+  color: #4e111c;
   font-weight: bold;
 }
 
@@ -1036,7 +1036,7 @@ header .div-header .divImg img {
           box-sizing: border-box;
   overflow: hidden !important;
   position: relative;
-  background-color: #5e17eb;
+  background-color: #4e111c;
   border-radius: 8px;
   -o-object-fit: cover;
      object-fit: cover;
@@ -1188,7 +1188,7 @@ header .div-header .divImg img {
   width: 100%;
   padding: 12px;
   font-size: 16px;
-  border: 2px solid #5e17eb;
+  border: 2px solid #4e111c;
   border-radius: 8px;
 }
 
@@ -1196,30 +1196,30 @@ header .div-header .divImg img {
   width: 100%;
   padding: 10px;
   font-size: 16px;
-  border: 2px solid #5e17eb;
+  border: 2px solid #4e111c;
   border-radius: 5px;
 }
 
 .seccion-form .div-form form #btnValidar {
   width: auto;
   padding: 10px 30px;
-  background: #00051de8;
+  background: #4e111c;
   margin: 10px 0px;
   border-radius: 5px;
   text-decoration: none;
   color: white !important;
   font-weight: 400;
   font-size: 16px !important;
-  border: 2px solid #00051de8;
+  border: 2px solid #4e111c;
   font-weight: bold;
-  -webkit-box-shadow: 0px 2px 2px #00051de8;
-          box-shadow: 0px 2px 2px #00051de8;
+  -webkit-box-shadow: 0px 2px 2px #4e111c;
+          box-shadow: 0px 2px 2px #4e111c;
 }
 
 .seccion-form .div-form form #btnValidar:hover {
   -webkit-transition: all .3s;
   transition: all .3s;
-  border: 2px solid #5e17eb;
+  border: 2px solid #4e111c;
   background-color: transparent;
   color: white !important;
 }
@@ -1249,7 +1249,7 @@ header .div-header .divImg img {
 
 .seccion-trab {
   width: 100%;
-  background-color: #5e17eb;
+  background-color: #4e111c;
 }
 
 .seccion-trab .div-trab {
@@ -1301,7 +1301,7 @@ header .div-header .divImg img {
 
 footer {
   width: 100%;
-  background-color: #5e17eb;
+  background-color: #4e111c;
 }
 
 footer hr {
@@ -1356,7 +1356,7 @@ footer .divFooter div a ion-icon {
 }
 
 .arrayBottom ion-icon {
-  color: #5e17eb;
+  color: #4e111c;
   font-size: 40px;
 }
 
