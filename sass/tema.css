@@ -1,0 +1,149 @@
+/* Tema único: granate #4e111c + crema #f6eadf.
+   Sin modo claro ni oscuro. Se carga después de main.css. */
+
+:root {
+  --granate: #4e111c;
+  --granate-suave: #6b2a36;
+  --crema: #f6eadf;
+  --crema-oscuro: #ecdccb;
+  --texto: #4e111c;
+}
+
+/* ---- Base ---- */
+html, body, body.tema {
+  background-color: var(--crema) !important;
+  color: var(--texto) !important;
+}
+
+body.tema h1,
+body.tema h2,
+body.tema h3,
+body.tema h4,
+body.tema p,
+body.tema li,
+body.tema label,
+body.tema span,
+body.tema a {
+  color: var(--texto);
+}
+
+body.tema a:hover {
+  color: var(--granate-suave);
+}
+
+/* Logo */
+#miLogo,
+#miLogo span,
+#miLogo h1 {
+  color: var(--granate) !important;
+}
+
+/* ---- Secciones y contenedores ---- */
+header,
+header .color,
+.color,
+.seccionMi,
+.seccion-portafolio,
+.seccion-form,
+.seccion-form .div-form,
+footer,
+.otra,
+.divFooter {
+  background-color: var(--crema) !important;
+  background-image: none !important;
+}
+
+.seccion-trab,
+.seccion-trab .div-trab {
+  background-color: var(--granate) !important;
+}
+
+.seccion-trab h1,
+.seccion-trab h3,
+.seccion-trab p {
+  color: var(--crema) !important;
+}
+
+/* Tarjetas de proyectos */
+.tarjt-portafolio {
+  background-color: #fffaf3 !important;
+  border: 1px solid var(--crema-oscuro) !important;
+  box-shadow: 0 6px 18px rgba(78, 17, 28, .12);
+}
+
+.tarjt-portafolio .text h1,
+.tarjt-portafolio .text p {
+  color: var(--texto) !important;
+}
+
+/* ---- Botones ---- */
+.boton-1,
+.boton-2,
+.seccion-form .div-form form #btnValidar,
+#btnValidar,
+#botContactame,
+.otra button,
+.idioma-btn {
+  background-color: var(--granate) !important;
+  background: var(--granate) !important;
+  border: 2px solid var(--granate) !important;
+  color: var(--crema) !important;
+  box-shadow: 0 2px 6px rgba(78, 17, 28, .25) !important;
+}
+
+.boton-1:hover,
+.boton-2:hover,
+#btnValidar:hover,
+#botContactame:hover,
+.idioma-btn:hover {
+  background-color: var(--granate-suave) !important;
+  background: var(--granate-suave) !important;
+  color: var(--crema) !important;
+}
+
+/* ---- Formulario ---- */
+.seccion-form input,
+.seccion-form textarea {
+  background-color: #fffaf3 !important;
+  color: var(--texto) !important;
+  border: 1px solid var(--granate-suave) !important;
+}
+
+/* ---- Menú desplegable ---- */
+.divMenu nav .linkMenu,
+.openMenu {
+  background-color: var(--granate) !important;
+}
+
+.divMenu nav .linkMenu p,
+.divMenu nav .linkMenu a,
+.openMenu a {
+  color: var(--crema) !important;
+}
+
+.divMenu nav .divIcoMenu .icoMenu ion-icon,
+#icono {
+  color: var(--granate) !important;
+}
+
+/* ---- Modal de contacto ---- */
+.mensajeBienvenida,
+.mensajeBienvenida .tarjeB,
+.tarjeB {
+  background-color: var(--granate) !important;
+}
+
+.mensajeBienvenida .tarjeB *,
+.tarjeB * {
+  color: var(--crema) !important;
+}
+
+/* ---- Visor de plantillas ---- */
+.visor {
+  background: rgba(78, 17, 28, .94) !important;
+}
+
+/* ---- Oculta el botón de modo claro/oscuro ---- */
+.div-color-pagina {
+  display: none !important;
+}
