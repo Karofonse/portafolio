@@ -2,3 +2,7 @@
 *.png
 *.ico 
 
+
+# Imagenes del portafolio
+!images/**/*.jpg
+!images/**/*.png
