@@ -227,3 +227,29 @@ footer ion-icon,
   .divMenu nav .linkMenu a { color: #4e111c !important; font-size: 16px; text-decoration: none; }
   .divMenu nav .linkMenu a.boton-1 { color: #f6eadf !important; padding: 8px 18px; }
 }
+
+/* Tipografía: Playfair Display para títulos, Hanken Grotesk para texto */
+body.tema,
+body.tema p,
+body.tema span,
+body.tema a,
+body.tema li,
+body.tema label,
+body.tema input,
+body.tema textarea,
+body.tema button {
+  font-family: "Hanken Grotesk", system-ui, sans-serif !important;
+}
+body.tema h1,
+body.tema h2,
+body.tema h3,
+body.tema h4 {
+  font-family: "Playfair Display", Georgia, serif !important;
+}
+
+/* Sin sombra en el menú */
+.divMenu nav .linkMenu,
+.openMenu,
+.divMenu nav .linkMenu .padre {
+  box-shadow: none !important;
+}
