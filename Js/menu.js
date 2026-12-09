@@ -6,25 +6,32 @@ let iconoMenu = document.getElementById('icono');
 let estadoM = false;
 
 // Plantilla
-const templateMenu = `
+function plantillaMenu() {
+    const en = document.documentElement.lang === 'en';
+    const t = en
+        ? { inicio: 'Home', sobre: 'About', hab: 'Skills', port: 'Portfolio', plant: 'Templates', contacto: 'Contact' }
+        : { inicio: 'Inicio', sobre: 'Sobre mí', hab: 'Habilidades', port: 'Portafolio', plant: 'Plantillas', contacto: 'Contacto' };
+    return `
 <div class="padre">
     <div>
-        <a id="links" href="#">Inicio</a>
-        <a id="links" href="#sobreMi">Sobre Mi</a>
-        <a id="links" href="#habilidades">Habilidades</a>
-        <a id="links" href="#portafolio">Portafolio</a>
+        <a id="links" href="#">${t.inicio}</a>
+        <a id="links" href="#sobreMi">${t.sobre}</a>
+        <a id="links" href="#habilidades">${t.hab}</a>
+        <a id="links" href="#portafolio">${t.port}</a>
+        <a id="links" href="#redes">${t.plant}</a>
     </div>
     <div>
-        <a href="#contacto" class="boton-1">Contactos</a>
+        <a href="#contacto" class="boton-1">${t.contacto}</a>
     </div>
 </div>
 `;
+}
 
 // Clases 
 class AbMenu{
     openMenu(tipo){
         if(tipo === 'open'){
-            contentMenu.innerHTML = templateMenu
+            contentMenu.innerHTML = plantillaMenu()
             contentMenu.className = 'openMenu';
             iconoMenu.name = 'close-outline';
             iconoMenu.style.color = 'white'; 
