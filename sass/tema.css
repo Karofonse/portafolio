@@ -253,3 +253,16 @@ body.tema h4 {
 .divMenu nav .linkMenu .padre {
   box-shadow: none !important;
 }
+
+/* Todo el texto en Hanken Grotesk; títulos y logo en Playfair Display */
+body.tema *:not(ion-icon):not(.material-icons) {
+  font-family: "Hanken Grotesk", system-ui, sans-serif !important;
+}
+body.tema h1,
+body.tema h2,
+body.tema h3,
+body.tema h4,
+body.tema #miLogo,
+body.tema #miLogo * {
+  font-family: "Playfair Display", Georgia, serif !important;
+}
