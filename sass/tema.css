@@ -255,7 +255,26 @@ body.tema h4 {
 }
 
 /* Todo el texto en Hanken Grotesk; títulos y logo en Playfair Display */
-body.tema *:not(ion-icon):not(.material-icons) {
+body.tema div,
+body.tema section,
+body.tema header,
+body.tema footer,
+body.tema nav,
+body.tema ul,
+body.tema ol,
+body.tema strong,
+body.tema em,
+body.tema small,
+body.tema b,
+body.tema i,
+body.tema span,
+body.tema p,
+body.tema a,
+body.tema li,
+body.tema label,
+body.tema input,
+body.tema textarea,
+body.tema button {
   font-family: "Hanken Grotesk", system-ui, sans-serif !important;
 }
 body.tema h1,
