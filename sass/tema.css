@@ -166,16 +166,13 @@ footer,
   height: auto;
 }
 
-/* Banner a ancho completo, centrado dentro del contenedor */
+/* Banner a ancho completo, fuera del contenedor */
 .header-banner {
   display: block !important;
-  width: 100vw !important;
-  max-width: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
   height: auto !important;
-  margin-left: calc(50% - 50vw) !important;
-  margin-right: 0 !important;
-  position: static !important;
-  transform: none !important;
+  margin: 0 !important;
 }
 body.tema { overflow-x: hidden; }
 
