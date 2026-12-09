@@ -158,3 +158,10 @@ footer,
 .div-color-pagina {
   display: none !important;
 }
+
+/* Banner de cabecera */
+.header-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+}
