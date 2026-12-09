@@ -166,17 +166,18 @@ footer,
   height: auto;
 }
 
-/* Banner a ancho completo */
+/* Banner a ancho completo, centrado dentro del contenedor */
 .header-banner {
   display: block !important;
   width: 100vw !important;
-  max-width: 100vw !important;
-  margin: 0 !important;
+  max-width: none !important;
   height: auto !important;
-  position: relative !important;
-  left: 50% !important;
-  transform: translateX(-50%) !important;
+  margin-left: calc(50% - 50vw) !important;
+  margin-right: 0 !important;
+  position: static !important;
+  transform: none !important;
 }
+body.tema { overflow-x: hidden; }
 
 /* CTA final con fondo floral */
 .cta-final {
