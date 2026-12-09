@@ -177,3 +177,24 @@ footer,
   left: 50% !important;
   transform: translateX(-50%) !important;
 }
+
+/* CTA final con fondo floral */
+.cta-final {
+  background: url("../images/cta-fondo.webp") center / cover no-repeat;
+  padding: 90px 16px;
+  text-align: center;
+}
+.cta-caja {
+  max-width: 680px; margin: 0 auto; padding: 48px 32px;
+  background: var(--granate); border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(78, 17, 28, .25);
+}
+.cta-caja h1, .cta-caja h3, .cta-caja p, .cta-caja a, .cta-caja span {
+  color: var(--crema) !important;
+}
+.cta-caja h1 { font-size: 2rem; margin: 6px 0 14px; }
+.cta-caja p { margin: 0 0 22px; }
+.cta-caja .boton-1 {
+  background: var(--crema) !important; border-color: var(--crema) !important;
+}
+.cta-caja .boton-1 span { color: var(--granate) !important; }
