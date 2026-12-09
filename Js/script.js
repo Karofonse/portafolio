@@ -33,25 +33,3 @@ function cerrarMen() {
     abrirMen.style.top = '-1000px'
 }
 
-// validar formulario
-const nombre = document.querySelector('.nombre').value
-const correo = document.querySelector('.email').value
-const mensaj = document.querySelector('.mensaje').value
-const botonValidar = document.querySelector('#btnValidar')
-const alerta = document.getElementById('alerta')
-
-var mensajeHTML = `
-    <div class="alert alert-danger" role="alert">
-        Llene todos los campos.
-    </div>
-`;
-
-// funcion validar formulario
-botonValidar.addEventListener('click', () => {
-
-    if(nombre === '' || correo === '' || mensaj === ''){
-        alerta.innerHTML = mensajeHTML;
-    }else {
-        alerta.innerHTML = '';
-    }
-})
