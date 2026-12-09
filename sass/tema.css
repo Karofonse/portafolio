@@ -178,7 +178,7 @@ body.tema { overflow-x: hidden; }
 
 /* CTA final con fondo floral */
 .cta-final {
-  background: url("../images/cta-fondo-v2.jpg") center / cover no-repeat;
+  background: #f6eadf url("../images/cta-fondo-v2.jpg") center / contain no-repeat;
   padding: 90px 16px;
   text-align: center;
 }
@@ -211,4 +211,19 @@ footer ion-icon,
 .divFooter ion-icon,
 .text-white {
   color: var(--granate) !important;
+}
+
+/* Menú: enlaces visibles en escritorio, burger solo en móvil */
+.linkMenu:not(.openMenu) { display: none; }
+@media screen and (min-width: 951px) {
+  .divMenu nav .divIcoMenu { display: none !important; }
+  .divMenu nav { display: flex; align-items: center; }
+  .divMenu nav .linkMenu {
+    display: flex !important; position: static !important; width: auto !important;
+    height: auto !important; background: none !important;
+  }
+  .divMenu nav .linkMenu .padre { display: flex; align-items: center; gap: 28px; }
+  .divMenu nav .linkMenu .padre > div { display: flex; align-items: center; gap: 22px; }
+  .divMenu nav .linkMenu a { color: #4e111c !important; font-size: 16px; text-decoration: none; }
+  .divMenu nav .linkMenu a.boton-1 { color: #f6eadf !important; padding: 8px 18px; }
 }
