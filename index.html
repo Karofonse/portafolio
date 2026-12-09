@@ -63,6 +63,7 @@
 			display: flex; align-items: center; justify-content: center; padding: 16px;
 		}
 		.visor[hidden] { display: none; }
+		body.visor-abierto header, body.visor-abierto .div-color-pagina, body.visor-abierto .idioma-btn { visibility: hidden; }
 		.visor img {
 			max-width: 92vw; max-height: 86vh; border-radius: 10px; box-shadow: 0 10px 40px rgba(0, 0, 0, .6);
 		}
@@ -538,12 +539,14 @@
 				mostrar(grupo.indexOf(img));
 				visor.hidden = false;
 				document.body.style.overflow = 'hidden';
+				document.body.classList.add('visor-abierto');
 				document.getElementById('vCerrar').focus();
 			}
 			function cerrar() {
 				visor.hidden = true;
 				vImg.src = '';
 				document.body.style.overflow = '';
+				document.body.classList.remove('visor-abierto');
 			}
 
 			document.querySelectorAll('[data-carrusel] img').forEach(function (img) {
