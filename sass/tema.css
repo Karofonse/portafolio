@@ -196,3 +196,19 @@ body.tema { overflow-x: hidden; }
   background: var(--crema) !important; border-color: var(--crema) !important;
 }
 .cta-caja .boton-1 span { color: var(--granate) !important; }
+
+/* Footer en granate */
+footer,
+footer .contenedor,
+.divFooter {
+  background-color: var(--crema) !important;
+}
+footer p,
+footer a,
+footer ion-icon,
+.divFooter p,
+.divFooter a,
+.divFooter ion-icon,
+.text-white {
+  color: var(--granate) !important;
+}
